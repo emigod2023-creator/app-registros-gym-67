@@ -1,0 +1,6 @@
+{
+  "name": "App de Registros Gym 67",
+  "description": "Aplicación PWA offline-first para registrar, organizar y analizar entrenamientos de gimnasio con almacenamiento local en IndexedDB y copias de seguridad ZIP.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
